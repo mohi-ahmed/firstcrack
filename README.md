@@ -4,8 +4,6 @@ First Crack is an interactive coffee roast explorer. A rotary dial shows how the
 
 ![First Crack in Dark roast mode, with the rotary dial, roast chart, glass jar, and steaming cup](docs/dark-roast.png)
 
-> **Repository status:** This GitHub repository currently contains the documentation and screenshots. The local setup commands require the application source and assets.
-
 ## Explore the site
 
 | View | What you can do |
@@ -55,9 +53,11 @@ Release the dial at Dark or press **End** to reveal the showcase. **Find Your Ro
 
 ## Run locally
 
-Use Node.js **20.19+ on the 20.x line**, or **22.12+**. From a checkout containing the application files, install the locked dependencies and start Vite:
+Use Node.js **20.19+ on the 20.x line**, or **22.12+**. Clone the repository, install the locked dependencies, and start Vite:
 
 ```sh
+git clone https://github.com/mohi-ahmed/firstcrack.git
+cd firstcrack
 npm ci
 npm run dev -- --port 4173
 ```
