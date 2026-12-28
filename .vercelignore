@@ -1,0 +1,10 @@
+node_modules/
+dist/
+verification/
+reference/
+public/reference/
+public/assets/*.png
+output/
+.playwright-cli/
+.env
+.env.*
