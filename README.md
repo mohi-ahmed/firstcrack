@@ -2,9 +2,9 @@
 
 First Crack is an interactive coffee roast explorer. A rotary dial shows how the beans, lighting, and illustrative roast curve change from green to dark. Explore the roast profiles, try a brew recipe, or release the dial at Dark to reveal a cinematic product showcase.
 
-![First Crack’s final showcase with a glass jar of roasted beans, a coffee cup, and the Find Your Roast button](docs/showcase.png)
+![First Crack in Dark roast mode, with the rotary dial, roast chart, glass jar, and steaming cup](docs/dark-roast.png)
 
-> **Repository status:** This GitHub repository currently contains the documentation and showcase screenshot. The local setup commands require the application source and assets.
+> **Repository status:** This GitHub repository currently contains the documentation and screenshots. The local setup commands require the application source and assets.
 
 ## Explore the site
 
@@ -16,6 +16,12 @@ First Crack is an interactive coffee roast explorer. A rotary dial shows how the
 | **Story** | Learn what first crack means in coffee roasting and how it inspired the project. |
 
 Search and shopping bag controls show demo notices. The roast chart uses illustrative data, and the recipes are starting points.
+
+## Final showcase
+
+Release the dial at Dark or press **End** to reveal the showcase. **Find Your Roast** returns you to the Raw stage.
+
+![The final First Crack showcase, with a glass jar, a coffee cup, and the Find Your Roast button](docs/showcase.png)
 
 ## Technology stack
 
